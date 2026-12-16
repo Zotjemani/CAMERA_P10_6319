@@ -1,4 +1,10 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<uses-permission android:name="android.permission.CAMERA" />
+<uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+<key>NSCameraUsageDescription</key>
+<string>Aplikasi memerlukan akses kamera untuk mengambil foto dokumentasi lapangan.</string>
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Aplikasi memerlukan akses galeri untuk memilih foto dokumentasi lapangan.</string>
     <application
         android:label="dokumentasi_lapangan"
         android:name="${applicationName}"
